@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rainnier Singson - Filmmaker & VFX Artist</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Sticky Nav -->
+    <nav class="site-nav" id="site-nav">
+        <div class="nav-inner">
+            <a href="#hero" class="nav-logo">RS</a>
+        
+            <div class="nav-links" id="navLinks">
+                <div class="nav-highlight" id="navHighlight"></div>
+        
+                <a href="#reel" class="nav-link">Reel</a>
+                <a href="#work" class="nav-link">Work</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>RAINNIER<br>SINGSON</h1>
+                <p class="hero-subtitle">Bringing impossible visions into reality</p>
+                <div class="hero-tags">
+                    <span>Filmmaker</span>
+                    <span>•</span>
+                    <span>Director</span>
+                    <span>•</span>
+                    <span>VFX Artist</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Reel Section -->
+    <section id="reel">
+        <div class="container">
+            <h2>DEMO REEL</h2>
+            <div class="video-container reel-preview" id="reelPreview">
+                <video autoplay muted loop playsinline>
+                    <source src="preview.mp4" type="video/mp4">
+                </video>
+            
+                <div class="project-overlay">
+                    <div class="play-button">
+                        <div class="play-icon"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Modal -->
+            <div class="video-modal" id="videoModal">
+                <span class="close-btn" id="closeModal">&times;</span>
+                <iframe
+                    id="youtubePlayer"
+                    src=""
+                    frameborder="0"
+                    allow="autoplay; encrypted-media"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Work Section -->
+    <section class="bg-dark" id="work">
+        <div class="container">
+            <h2>FEATURED<br>WORK</h2>
+
+            <!-- Tabs -->
+            <div class="tabs">
+                <button class="tab-button active" data-tab="all">All Work</button>
+                <button class="tab-button" data-tab="music">Music Videos</button>
+                <button class="tab-button" data-tab="commercial">Commercials</button>
+                <button class="tab-button" data-tab="vfx">VFX Showcase</button>
+                <button class="tab-button" data-tab="films">Films</button>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="projects-grid" id="projectsGrid"></div>
+
+            <!-- Empty State for Films -->
+            <div class="empty-state hidden" id="emptyState">
+                <p>Film projects coming soon</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2>ABOUT</h2>
+            <div class="about-grid">
+                <div class="profile-image">
+                    <img src="rainnier.jpg" alt="Rainnier Singson">
+                </div>
+                <div class="about-text">
+                    <p>I'm a filmmaker, director, and cinematographer specializing in VFX with a passion for transforming creative visions into visual reality.</p>
+                    <p>My work has reached hundreds of millions across social platforms, collaborating with artists like Yden and Kyupone, and creating promotional content for brands including University of the Cordilleras and SM City Baguio.</p>
+                    <p>Every project is an opportunity to push creative boundaries and craft compelling visual stories that resonate.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="bg-dark" id="contact">
+        <div class="container">
+            <h2>LET'S WORK<br>TOGETHER</h2>
+            <div class="contact-content">
+                <a href="mailto:rainniersingsoncollab@gmail.com" class="email-link">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                    </svg>
+                    <span style="text-decoration: underline;">rainniersingsoncollab@gmail.com</span>
+                </a>
+
+                <div class="social-divider">
+                    <p class="social-label">Follow</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/rainnier.singson" target="_blank" rel="noopener noreferrer" class="social-link">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                            </svg>
+                            <span>@rainnier.singson</span>
+                        </a>
+
+                        <a href="https://facebook.com/rainnier.singson" target="_blank" rel="noopener noreferrer" class="social-link">
+                            <svg fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                            <span>Rainnier Singson</span>
+                        </a>
+
+                        <a href="https://tiktok.com/@rainniersingson" target="_blank" rel="noopener noreferrer" class="social-link">
+                            <svg fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                            </svg>
+                            <span>rainniersingson</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2026 Rainnier Singson. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+
+        const reelPreview = document.getElementById('reelPreview');
+        const modal = document.getElementById('videoModal');
+        const player = document.getElementById('youtubePlayer');
+        const closeBtn = document.getElementById('closeModal');
+
+        reelPreview.addEventListener('click', () => {
+            modal.style.display = 'flex';
+            player.src = "https://www.youtube.com/embed/G6Rr-7USs3s?autoplay=1";
+        });
+
+        closeBtn.addEventListener('click', () => {
+            modal.style.display = 'none';
+            player.src = "";
+        });
+
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                modal.style.display = 'none';
+                player.src = "";
+            }
+        });
+
+        // ── Sticky nav: show frosted glass after scrolling ──
+        const nav = document.getElementById('site-nav');
+        const NAV_H = nav.offsetHeight;
+
+        window.addEventListener('scroll', () => {
+            nav.classList.toggle('scrolled', window.scrollY > 60);
+        });
+
+        // ── Smooth scroll with nav offset compensation ──
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                const target = document.querySelector(targetId);
+                if (!target) return;
+                e.preventDefault();
+                const top = target.getBoundingClientRect().top + window.scrollY - NAV_H;
+                window.scrollTo({ top, behavior: 'smooth' });
+            });
+        });
+
+        // ── Video fallback ──
+        const iframe = document.querySelector('.video-container iframe');
+        const fallback = document.getElementById('videoFallback');
+        setTimeout(() => {
+            try {
+                if (!iframe.contentWindow || iframe.contentWindow.length === 0) {
+                    iframe.style.display = 'none';
+                    fallback.style.display = 'flex';
+                }
+            } catch (e) {
+                iframe.style.display = 'none';
+                fallback.style.display = 'flex';
+            }
+        }, 5000);
+
+        // ── Projects ──
+        const allProjects = [
+            {
+                title: "Yden - Petsa",
+                description: "Official music video collaboration",
+                category: "music",
+                link: "https://www.youtube.com/watch?v=akB8z58a1_g",
+                thumbnail: "https://img.youtube.com/vi/akB8z58a1_g/maxresdefault.jpg"
+            },
+            {
+                title: "Kyupone - Ilaw Sa'king Pag-uwi",
+                description: "Lyric Video Collaboration",
+                category: "music",
+                link: "https://www.youtube.com/watch?v=C53Hs1FQO7E",
+                thumbnail: "https://img.youtube.com/vi/C53Hs1FQO7E/maxresdefault.jpg"
+            },
+            {
+                title: "Kyupone - Guni-Guni",
+                description: "Artist Visuals Collaboration",
+                category: "music",
+                link: "https://www.youtube.com/watch?v=-bCYs6H6DE4",
+                thumbnail: "https://img.youtube.com/vi/-bCYs6H6DE4/maxresdefault.jpg"
+            },
+            {
+                title: "University of the Cordilleras",
+                description: "Promotional video advertisement",
+                category: "commercial",
+                link: "https://www.facebook.com/UCjaguars/videos/1144622297864521/",
+                thumbnail: null
+            },
+            {
+                title: "SM City Baguio",
+                description: "Promotional video advertisement",
+                category: "commercial",
+                link: "https://www.facebook.com/rainniersingson/videos/1574239629712740/",
+                thumbnail: null
+            },
+            {
+                title: "VFX Showcase",
+                description: "Viral visual effects content",
+                category: "vfx",
+                link: "https://www.tiktok.com/@rainniersingson/video/7535230911009361160",
+                thumbnail: null
+            },
+            {
+                title: "VFX Showcase #2",
+                description: "Millions of views across platforms",
+                category: "vfx",
+                link: "https://www.tiktok.com/@rainniersingson/video/7353208212868517126",
+                thumbnail: null
+            }
+        ];
+
+        let activeTab = 'all';
+
+        function getCategoryLabel(category) {
+            const labels = { music: 'Music Video', commercial: 'Commercial', vfx: 'Visual Effects', films: 'Film' };
+            return labels[category] || category;
+        }
+
+        function renderProjects() {
+            const grid = document.getElementById('projectsGrid');
+            const emptyState = document.getElementById('emptyState');
+            const filtered = activeTab === 'all' ? allProjects : allProjects.filter(p => p.category === activeTab);
+
+            if (activeTab === 'films') {
+                grid.classList.add('hidden');
+                emptyState.classList.remove('hidden');
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+            grid.classList.remove('hidden');
+
+            grid.innerHTML = filtered.map(project => `
+                <a href="${project.link}" target="_blank" rel="noopener noreferrer" class="project-card">
+                    <div class="project-thumbnail">
+                        ${project.thumbnail
+                            ? `<img src="${project.thumbnail}" alt="${project.title}">`
+                            : `<div class="project-placeholder">${project.title.charAt(0)}</div>`
+                        }
+                        <div class="project-overlay">
+                            <div class="play-button">
+                                <div class="play-icon"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="project-category">${getCategoryLabel(project.category)}</p>
+                        <h3 class="project-title">${project.title}</h3>
+                        <p class="project-description">${project.description}</p>
+                    </div>
+                </a>
+            `).join('');
+        }
+
+        document.querySelectorAll('.tab-button').forEach(button => {
+            button.addEventListener('click', function () {
+                document.querySelectorAll('.tab-button').forEach(btn => btn.classList.remove('active'));
+                this.classList.add('active');
+                activeTab = this.dataset.tab;
+                renderProjects();
+            });
+        });
+
+        renderProjects();
+
+        const links = document.querySelectorAll('.nav-link');
+        const highlight = document.getElementById('navHighlight');
+
+        function moveHighlight(el) {
+            const rect = el.getBoundingClientRect();
+            const parentRect = el.parentElement.getBoundingClientRect();
+
+            highlight.style.width = rect.width + 'px';
+            highlight.style.height = rect.height + 'px';
+            highlight.style.transform = `translateX(${rect.left - parentRect.left}px)`;
+        }
+
+        function setActive(link) {
+            links.forEach(l => l.classList.remove('active'));
+            link.classList.add('active');
+            moveHighlight(link);
+        }
+
+        // Click behavior
+        links.forEach(link => {
+            link.addEventListener('click', () => {
+                setActive(link);
+            });
+        });
+
+        // Scroll tracking
+        const sections = document.querySelectorAll('section');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+
+            sections.forEach(section => {
+                const top = window.scrollY;
+                const offset = section.offsetTop - 100;
+                const height = section.offsetHeight;
+
+                if (top >= offset && top < offset + height) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            links.forEach(link => {
+                if (link.getAttribute('href') === `#${current}`) {
+                    setActive(link);
+                }
+            });
+        });
+
+        // Initialize on load
+        window.addEventListener('load', () => {
+            if (links[0]) setActive(links[0]);
+        });
+    </script>
+</body>
+</html>
